@@ -72,6 +72,7 @@ Good curated lists save hours of searching. This one collects the lists that are
 
 ## Author Marketing and Newsletters
 
+- [Awesome Book Trailer Tools](https://github.com/grades2018/awesome-book-trailer-tools) - Tools for book trailers, BookTok and Reels clips, and short promo videos for authors.
 - [Awesome Email Marketing](https://github.com/LLazyEmail/awesome-email-marketing) - Email marketing resources and tools for building a reader list.
 - [Awesome Newsletter Tools](https://github.com/marcelkooi/awesome-newsletter-tools) - Email newsletter platforms, tools, and media.
 
