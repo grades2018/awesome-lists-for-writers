@@ -31,6 +31,7 @@ Good curated lists save hours of searching. This one collects the lists that are
 - [Awesome AI Fiction](https://github.com/foreverseapp/awesome-ai-fiction) - AI fiction tools for continuation, roleplay, companions, TTS, and local-first setups.
 - [Awesome AI Novel Editors](https://github.com/grades2018/awesome-ai-novel-editors) - AI tools for manuscript rewrite, line editing, and novel critique.
 - [Awesome AI Book Series Tools](https://github.com/grades2018/awesome-ai-book-series-tools) - Series bibles, continuity, and multi-book fiction.
+- [Awesome KI Buch Schreiben](https://github.com/grades2018/awesome-ki-buch-schreiben) - AI book drafting tools, writing apps, German spelling and style checkers, and self-publishing services for writing a book in German (German).
 - [Awesome Novel Skills](https://github.com/UnderleveledBuilder/awesome-novel-skills) - Agent skills for novels and web fiction, from outlining to serialized drafting (Chinese and English).
 - [Awesome Novel Tools](https://github.com/yutingzhao1991/awesome-novel-tools) - Novel writing tools collection (Chinese).
 
