@@ -64,6 +64,7 @@ Good curated lists save hours of searching. This one collects the lists that are
 
 - [Awesome KDP AI Tools](https://github.com/grades2018/awesome-kdp-ai-tools) - AI tools for Amazon KDP and self-publishing authors.
 - [Awesome Markdown to Book](https://github.com/grades2018/awesome-markdown-to-book) - Tools for turning a Markdown manuscript into a finished EPUB, print PDF, or web book.
+- [Awesome AI Audiobook Tools](https://github.com/grades2018/awesome-ai-audiobook-tools) - AI narration, retailer auto-narration programs, open-source ebook-to-audiobook converters, and audio production tools for indie authors.
 - [Awesome Self-Publishing Tools](https://github.com/devanasolver/awesome-self-publishing-tools) - Tools for self-published authors and small publishers, with honest pricing notes.
 - [Awesome Kindle](https://github.com/inchei/awesome-kindle) - Repositories that help with Amazon Kindle devices and ebooks.
 - [Awesome Markdown (mansucache)](https://github.com/mansucache/awesome-markdown) - The Markdown ecosystem for writing, conversion, and publishing (English and Chinese).
